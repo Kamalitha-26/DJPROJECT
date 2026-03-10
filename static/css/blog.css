@@ -1,0 +1,61 @@
+/* General body styling */
+body {
+    padding: 30px;
+    font-family: 'Georgia', serif;
+    font-size: 18px;
+    line-height: 1.6;
+    background-color: #fff;
+    color: #222;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-family: 'Lobster', sans-serif;
+    font-weight: 400;
+    color: #c25100;
+    margin-bottom: 10px;
+}
+
+/* Links inside headers */
+h1 a, h2 a {
+    color: #c25100;
+    text-decoration: none;
+}
+
+/* Page header styling */
+.page-header {
+    background-color: #c25100;
+    color: #fff;
+    padding: 20px 30px;
+    margin-bottom: 40px;
+}
+
+.page-header h1 a,
+.page-header h1 a:visited,
+.page-header h1 a:active {
+    color: #ffffff;
+    font-size: 36pt;
+    text-decoration: none;
+}
+
+/* Blog post block spacing */
+.post {
+    margin-bottom: 60px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Media elements styling */
+audio, video {
+    margin-top: 15px;
+    max-width: 100%;
+    display: block;
+}
+
+/* Labels like "Listen" or "Watch" */
+strong {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 16px;
+    color: #444;
+}
